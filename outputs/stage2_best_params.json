@@ -1,0 +1,6 @@
+{
+  "n_estimators": 300,
+  "class_weight": "balanced_subsample",
+  "max_features": 0.2,
+  "min_samples_leaf": 5
+}
